@@ -1,0 +1,24 @@
+# Local design notes and the developer reference (not published)
+docs/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+out/
+.cache/
+coverage/
+
+# Logs and editor / OS clutter
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local environment and tool settings
+.env
+.env.*
+.claude/settings.local.json

@@ -1,0 +1,11 @@
+{
+  "name": "chopper-rampage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chopper Rampage: a top-down helicopter gunship shooter in the browser, in plain JavaScript.",
+  "homepage": "https://gahrae.github.io/chopper-rampage/",
+  "scripts": {
+    "start": "node serve.mjs 8080"
+  }
+}
